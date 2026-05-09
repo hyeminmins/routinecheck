@@ -1,0 +1,13 @@
+{
+  "name": "Routine Checker",
+  "short_name": "루틴",
+  "description": "매일 루틴을 체크하고 습관을 만들어요",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#EDA0BC",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
